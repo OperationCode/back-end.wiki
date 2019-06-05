@@ -24,7 +24,7 @@ This allows the Django CLI recognize that there is a current Django migration th
 
 ## Perform Migration
 
-Using the kubectl rails console you can now run the migration
+Using the kubectl console you can now run the migration
 
 ```
 python manage.py migrate
